@@ -7,16 +7,16 @@ app.use(cors());
 const transporter= nodemailer.createTransport({
     service:"gmail",
     auth:{
-      user:"ajithachitravel@gmail.com",
-      pass:"knrv orfx vnkq nnoz",
+      user:"",
+      pass:"",
     }
    })
 app.post("/cont", (req,res)=>{
     const{EmailAddress,Phone,Subject,Message}=req.body; 
      console.log(req.body);
      const mailOptions={
-      from:"ajithachitravel@gmail.com",
-      to:"ajithachitravel@gmail.com",
+      from:"",
+      to:"",
       subject:Subject,
       text:`
       ${EmailAddress}
